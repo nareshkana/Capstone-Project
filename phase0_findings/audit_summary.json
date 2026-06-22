@@ -1,0 +1,41 @@
+{
+  "corpus_stats": {
+    "TTB": {
+      "sentences": 600,
+      "tokens": 9581
+    },
+    "MWTT": {
+      "sentences": 534,
+      "tokens": 2584
+    }
+  },
+  "deprel_only_TTB": [
+    "ccomp",
+    "compound:prt",
+    "csubj",
+    "cop",
+    "parataxis"
+  ],
+  "deprel_only_MWTT": [
+    "aux:pass",
+    "nsubj:nc",
+    "aux:neg",
+    "compound:redup",
+    "obl:agent",
+    "compound:lvc",
+    "obl:lmod",
+    "obl:cmpr",
+    "vocative",
+    "obl:tmod",
+    "fixed",
+    "obl:inst",
+    "nmod:poss",
+    "advcl:cond",
+    "obl:pmod"
+  ],
+  "feat_only_TTB": [
+    "NumForm",
+    "Reflex"
+  ],
+  "feat_only_MWTT": []
+}

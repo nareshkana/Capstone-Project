@@ -1,0 +1,44 @@
+=================================================================
+UNIFIED TAMIL TREEBANK — FINAL REPORT
+LLM-Assisted Annotation for Tamil Universal Dependencies
+=================================================================
+
+--- CORPUS OVERVIEW ---
+Total sentences  : 1940
+Total tokens     : 23921
+Avg sent length  : 12.33 tokens
+Unique forms     : 9241
+Unique lemmas    : 2282
+
+--- LAYER BREAKDOWN ---
+Layer 1 TTB (formal)    : 600 sents, 9581 tokens
+Layer 2 MWTT (convers.) : 534 sents, 2584 tokens
+Layer 3 Social media    : 806 sents, 11756 tokens
+
+--- ANNOTATION COVERAGE ---
+UPOS tags            : 14
+Dependency labels    : 45
+Feature=Value pairs  : 46
+
+--- VOCABULARY ---
+Total unique forms   : 9241
+Shared all 3 layers  : 118
+New from social media: 4991 forms
+
+--- OUTPUT FILES ---
+final/ta_unified_treebank.conllu  <- complete treebank
+final/layer1_ttb.conllu           <- TTB layer
+final/layer2_mwtt.conllu          <- MWTT layer
+final/layer3_social_media.conllu  <- social media layer
+final/statistics.json             <- full statistics
+final/merge_report.json           <- merge report
+final/final_report.txt            <- this report
+
+--- PIPELINE COMPLETE ---
+Phase 0: Audit       DONE
+Phase 1: Re-annotate DONE
+Phase 2: Social media DONE
+Phase 3: Train model  DONE
+Phase 4: Merge layers DONE
+Phase 5: Validate     DONE
+=================================================================
