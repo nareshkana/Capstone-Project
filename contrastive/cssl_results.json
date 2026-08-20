@@ -1,0 +1,10 @@
+{
+  "model": "TamilAnnotatorFromScratch + CSSL",
+  "lambda": 0.1,
+  "similarity_threshold": 0.5,
+  "pairs_used": 100,
+  "pure_tamil_upos": 91.13,
+  "pure_tamil_deprel": 83.06,
+  "codemix_upos": 79.35,
+  "codemix_deprel": 57.07
+}

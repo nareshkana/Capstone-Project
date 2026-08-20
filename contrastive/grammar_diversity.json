@@ -1,0 +1,12 @@
+{
+  "pure_tamil": {
+    "hybrid_morphology_pct": 0.0,
+    "light_verb_pct": 0.0,
+    "internal_phrase_pct": 0.0
+  },
+  "code_mixed": {
+    "hybrid_morphology_pct": 0.0,
+    "light_verb_pct": 0.0,
+    "internal_phrase_pct": 5.0
+  }
+}

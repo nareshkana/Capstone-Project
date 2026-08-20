@@ -11,27 +11,27 @@
   },
   "deprel_only_TTB": [
     "ccomp",
+    "cop",
     "compound:prt",
     "csubj",
-    "cop",
     "parataxis"
   ],
   "deprel_only_MWTT": [
-    "aux:pass",
     "nsubj:nc",
-    "aux:neg",
+    "advcl:cond",
+    "obl:cmpr",
     "compound:redup",
     "obl:agent",
-    "compound:lvc",
-    "obl:lmod",
-    "obl:cmpr",
-    "vocative",
     "obl:tmod",
-    "fixed",
+    "obl:pmod",
     "obl:inst",
+    "aux:pass",
+    "vocative",
     "nmod:poss",
-    "advcl:cond",
-    "obl:pmod"
+    "aux:neg",
+    "obl:lmod",
+    "fixed",
+    "compound:lvc"
   ],
   "feat_only_TTB": [
     "NumForm",

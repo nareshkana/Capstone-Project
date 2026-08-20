@@ -1,0 +1,157 @@
+[
+  {
+    "pure_idx": 32,
+    "codemix_idx": 403,
+    "sim": 0.5461
+  },
+  {
+    "pure_idx": 54,
+    "codemix_idx": 725,
+    "sim": 0.5093
+  },
+  {
+    "pure_idx": 69,
+    "codemix_idx": 496,
+    "sim": 0.5424
+  },
+  {
+    "pure_idx": 82,
+    "codemix_idx": 691,
+    "sim": 0.5023
+  },
+  {
+    "pure_idx": 144,
+    "codemix_idx": 542,
+    "sim": 0.5137
+  },
+  {
+    "pure_idx": 254,
+    "codemix_idx": 253,
+    "sim": 0.5036
+  },
+  {
+    "pure_idx": 281,
+    "codemix_idx": 556,
+    "sim": 0.5615
+  },
+  {
+    "pure_idx": 306,
+    "codemix_idx": 228,
+    "sim": 0.6619
+  },
+  {
+    "pure_idx": 314,
+    "codemix_idx": 210,
+    "sim": 0.5129
+  },
+  {
+    "pure_idx": 319,
+    "codemix_idx": 399,
+    "sim": 0.5277
+  },
+  {
+    "pure_idx": 326,
+    "codemix_idx": 111,
+    "sim": 0.5208
+  },
+  {
+    "pure_idx": 382,
+    "codemix_idx": 70,
+    "sim": 0.5244
+  },
+  {
+    "pure_idx": 435,
+    "codemix_idx": 202,
+    "sim": 0.5191
+  },
+  {
+    "pure_idx": 544,
+    "codemix_idx": 489,
+    "sim": 0.6008
+  },
+  {
+    "pure_idx": 584,
+    "codemix_idx": 329,
+    "sim": 0.5435
+  },
+  {
+    "pure_idx": 652,
+    "codemix_idx": 408,
+    "sim": 0.5106
+  },
+  {
+    "pure_idx": 752,
+    "codemix_idx": 720,
+    "sim": 0.5054
+  },
+  {
+    "pure_idx": 764,
+    "codemix_idx": 428,
+    "sim": 0.6211
+  },
+  {
+    "pure_idx": 769,
+    "codemix_idx": 431,
+    "sim": 0.5303
+  },
+  {
+    "pure_idx": 770,
+    "codemix_idx": 613,
+    "sim": 0.5001
+  },
+  {
+    "pure_idx": 819,
+    "codemix_idx": 445,
+    "sim": 0.5233
+  },
+  {
+    "pure_idx": 824,
+    "codemix_idx": 584,
+    "sim": 0.5137
+  },
+  {
+    "pure_idx": 845,
+    "codemix_idx": 689,
+    "sim": 0.5447
+  },
+  {
+    "pure_idx": 869,
+    "codemix_idx": 23,
+    "sim": 0.5789
+  },
+  {
+    "pure_idx": 873,
+    "codemix_idx": 784,
+    "sim": 0.5714
+  },
+  {
+    "pure_idx": 949,
+    "codemix_idx": 786,
+    "sim": 0.5079
+  },
+  {
+    "pure_idx": 962,
+    "codemix_idx": 540,
+    "sim": 0.6833
+  },
+  {
+    "pure_idx": 966,
+    "codemix_idx": 351,
+    "sim": 0.5478
+  },
+  {
+    "pure_idx": 994,
+    "codemix_idx": 40,
+    "sim": 0.5285
+  },
+  {
+    "pure_idx": 995,
+    "codemix_idx": 769,
+    "sim": 0.5825
+  },
+  {
+    "pure_idx": 1012,
+    "codemix_idx": 182,
+    "sim": 0.5121
+  }
+]
